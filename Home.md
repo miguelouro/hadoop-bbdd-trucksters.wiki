@@ -1,1 +1,1 @@
-Welcome to the hadoop-bbdd-trucksters wiki!
+Welcome to the hadoop-bbdd
